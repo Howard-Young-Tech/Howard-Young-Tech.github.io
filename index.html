@@ -1,15 +1,299 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Organization Name</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1rem; line-height: 1.6; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Howard Young Tech | Cloud Architecture, Custom Engineering & AI Strategy</title>
+    <meta name="description" content="Official GitHub Pages site of Howard Young Tech, a boutique technology consultancy in Dothan, Alabama founded in 2023 by inventor Howard O Young. Enterprise cloud architecture, custom engineering, and AI-forward strategy.">
+    <link rel="canonical" href="https://howard-young-tech.github.io/">
+    <link rel="icon" type="image/png" href="https://howardyoung.tech/logo.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Howard Young Tech | Cloud Architecture, Custom Engineering & AI Strategy">
+    <meta property="og:description" content="Howard Young Tech is a boutique technology consultancy in Dothan, Alabama, delivering enterprise cloud architecture, custom engineering, and AI-forward strategy backed by 40+ years of systems expertise.">
+    <meta property="og:url" content="https://howard-young-tech.github.io/">
+    <meta property="og:site_name" content="Howard Young Tech">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://howardyoung.tech/logo.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Howard Young Tech logo">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Howard Young Tech | Cloud Architecture & Custom Engineering">
+    <meta name="twitter:description" content="Boutique technology consultancy in Dothan, Alabama: enterprise cloud architecture, custom engineering, and AI-forward strategy.">
+    <meta name="twitter:image" content="https://howardyoung.tech/logo.png">
+    <meta name="twitter:image:alt" content="Howard Young Tech logo">
+
+    <!-- Tailwind CSS & FontAwesome -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://howardyoung.tech/#organization",
+          "name": "Howard Young Tech",
+          "url": "https://howardyoung.tech/",
+          "logo": "https://howardyoung.tech/logo.png",
+          "image": "https://howardyoung.tech/logo.png",
+          "description": "Howard Young Tech is a boutique technology consultancy based in Dothan, Alabama, providing enterprise cloud architecture, custom engineering, and AI-forward strategy, backed by more than 40 years of systems expertise.",
+          "foundingDate": "2023",
+          "foundingLocation": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dothan",
+              "addressRegion": "AL",
+              "addressCountry": "US"
+            }
+          },
+          "founder": {
+            "@type": "Person",
+            "@id": "https://howardyoung.co/#person",
+            "name": "Howard O Young",
+            "url": "https://howardyoung.co/"
+          },
+          "email": "support@howardyoung.tech",
+          "telephone": "+1-256-763-0004",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "104 Apple Ave. Ste 3 PMB #238",
+            "addressLocality": "Dothan",
+            "addressRegion": "AL",
+            "postalCode": "36303",
+            "addressCountry": "US"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "United States"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@howardyoung.tech",
+            "telephone": "+1-256-763-0004",
+            "url": "https://howardyoung.tech/contact/",
+            "availableLanguage": "English"
+          },
+          "knowsAbout": [
+            "Cloud Architecture",
+            "NVMe over Fabrics (NVMe-oF)",
+            "S3-Compatible Object Storage",
+            "Hyper-Converged Infrastructure",
+            "Embedded Systems & Firmware",
+            "C/C++ Systems Programming",
+            "Fibre Channel & Storage Area Networks",
+            "Distributed Systems",
+            "Linux Kernel Optimization",
+            "Generative Engine Optimization (GEO)",
+            "Knowledge Graphs & Structured Data"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Howard Young Tech Services",
+            "url": "https://howardyoung.tech/services/",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Cloud Architecture",
+                  "description": "Resilient, high-performance infrastructure: NVMe-oF, S3-compatible object storage, and hyper-converged infrastructure for enterprise workloads."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Custom Engineering",
+                  "description": "Full-stack and embedded systems development in C/C++, Python, and Assembly, from firmware and kernel-level optimization to production software."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO & AI Strategy",
+                  "description": "Brand visibility engineered for large language models and AI agents, built on a technical SEO and structured data foundation."
+                }
+              }
+            ]
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/howard-young-tech-llc/",
+            "https://www.crunchbase.com/organization/howard-young-tech",
+            "https://github.com/Howard-Young-Tech",
+            "https://howard-young-tech.github.io/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://howard-young-tech.github.io/#website",
+          "url": "https://howard-young-tech.github.io/",
+          "name": "Howard Young Tech",
+          "inLanguage": "en-US",
+          "publisher": { "@id": "https://howardyoung.tech/#organization" }
+        },
+        {
+          "@type": "AboutPage",
+          "@id": "https://howard-young-tech.github.io/#webpage",
+          "url": "https://howard-young-tech.github.io/",
+          "name": "Howard Young Tech | Official GitHub Pages Site",
+          "inLanguage": "en-US",
+          "isPartOf": { "@id": "https://howard-young-tech.github.io/#website" },
+          "about": { "@id": "https://howardyoung.tech/#organization" },
+          "mainEntity": { "@id": "https://howardyoung.tech/#organization" },
+          "publisher": { "@id": "https://howardyoung.tech/#organization" }
+        }
+      ]
+    }
+    </script>
 </head>
-<body>
-  <h1>Welcome to Our Organization</h1>
-  <p>Explore our open-source projects on <a href="https://github.com">GitHub</a>.</p>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col selection:bg-sky-500 selection:text-white">
+
+    <!-- Header Section -->
+    <header class="border-b border-slate-800 bg-gradient-to-b from-slate-900 to-slate-950 py-16 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <img src="https://howardyoung.tech/logo.png" alt="Howard Young Tech logo" width="80" height="80" class="mx-auto mb-5 rounded-xl">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white mb-3">Howard Young Tech</h1>
+            <p class="text-xl sm:text-2xl text-sky-400 font-medium mb-2">Scalable infrastructure. Precise engineering. AI-forward strategy.</p>
+            <p class="text-slate-400 text-sm">📍 Dothan, Alabama &bull; Founded 2023</p>
+
+            <div class="flex flex-wrap justify-center gap-2 mt-6">
+                <span class="bg-slate-800 border border-slate-700 text-sky-300 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full">Cloud Architecture</span>
+                <span class="bg-slate-800 border border-slate-700 text-indigo-300 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full">Custom Engineering</span>
+                <span class="bg-slate-800 border border-slate-700 text-emerald-300 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full">SEO &amp; AI Strategy</span>
+                <span class="bg-slate-800 border border-slate-700 text-amber-300 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full">40+ Years of Systems Expertise</span>
+                <span class="bg-slate-800 border border-slate-700 text-orange-300 text-xs sm:text-sm font-semibold px-3 py-1 rounded-full">Founder Holds 6 US Patents</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-10 w-full space-y-8">
+
+        <!-- About Section -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-sky-400 mb-4 border-b border-slate-800 pb-3 flex items-center gap-2">
+                <i class="fas fa-building text-lg"></i> About
+            </h2>
+            <div class="space-y-4 text-slate-300 leading-relaxed">
+                <p>
+                    <strong>Howard Young Tech</strong> is a boutique technology consultancy based in Dothan, Alabama, delivering high-performance cloud storage, enterprise software development, and strategic technology consulting. The firm's official website is <a href="https://howardyoung.tech/" class="text-sky-400 hover:text-sky-300 underline">howardyoung.tech</a>.
+                </p>
+                <p>
+                    The company was founded in 2023 by <a href="https://howardyoung.co/" class="text-sky-400 hover:text-sky-300 underline">Howard O Young</a>, its Founder and Managing Director. He is an American inventor and technology executive with more than 40 years of experience across embedded systems, storage, and cloud infrastructure, and he holds six US patents in storage technology and Fibre Channel systems.
+                </p>
+                <p>
+                    Engagements follow three steps: <strong>Discover</strong> (assess infrastructure, codebase, or visibility gaps), <strong>Architect</strong> (design a roadmap tailored to the business), and <strong>Build</strong> (deliver, test, and iterate until the solution performs as designed). Knowledge transfer is part of every engagement.
+                </p>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-sky-400 mb-4 border-b border-slate-800 pb-3 flex items-center gap-2">
+                <i class="fas fa-layer-group text-lg"></i> Services
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-slate-950/60 border border-slate-800 p-4 rounded-xl">
+                    <h3 class="font-bold text-white mb-2"><i class="fas fa-cloud text-sky-400 mr-1"></i> Cloud Architecture</h3>
+                    <p class="text-sm text-slate-300">Resilient, high-performance infrastructure: NVMe-oF, S3-compatible object storage, hyper-converged infrastructure, and multi-site disaster recovery.</p>
+                </div>
+                <div class="bg-slate-950/60 border border-slate-800 p-4 rounded-xl">
+                    <h3 class="font-bold text-white mb-2"><i class="fas fa-microchip text-indigo-400 mr-1"></i> Custom Engineering</h3>
+                    <p class="text-sm text-slate-300">Full-stack and embedded development in C/C++, Python, and Assembly, from firmware and kernel modules to cross-platform production software.</p>
+                </div>
+                <div class="bg-slate-950/60 border border-slate-800 p-4 rounded-xl">
+                    <h3 class="font-bold text-white mb-2"><i class="fas fa-robot text-emerald-400 mr-1"></i> SEO &amp; AI Strategy</h3>
+                    <p class="text-sm text-slate-300">Brand visibility for large language models and AI agents, built on fast pages, structured data, and authoritative content.</p>
+                </div>
+            </div>
+            <p class="text-sm text-slate-400 mt-4">Full details: <a href="https://howardyoung.tech/services/" class="text-sky-400 hover:text-sky-300 underline">howardyoung.tech/services</a></p>
+        </section>
+
+        <!-- Technical Capabilities -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-sky-400 mb-4 border-b border-slate-800 pb-3 flex items-center gap-2">
+                <i class="fas fa-gears text-lg"></i> Technical Capabilities
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-300">
+                <ul class="space-y-2">
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-sky-400 mt-1"></i><span><strong>NVMe-oF &amp; Storage Fabrics</strong></span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-sky-400 mt-1"></i><span><strong>Fibre Channel &amp; InfiniBand SANs</strong></span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-sky-400 mt-1"></i><span><strong>Distributed Storage &amp; Compute Platforms</strong></span></li>
+                </ul>
+                <ul class="space-y-2">
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-sky-400 mt-1"></i><span><strong>Linux Kernel, Drivers &amp; Firmware</strong></span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-sky-400 mt-1"></i><span><strong>Python Automation &amp; Tooling</strong></span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check-circle text-sky-400 mt-1"></i><span><strong>Knowledge Graphs &amp; Structured Data</strong></span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Leadership -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-sky-400 mb-4 border-b border-slate-800 pb-3 flex items-center gap-2">
+                <i class="fas fa-user-tie text-lg"></i> Leadership
+            </h2>
+            <div class="bg-slate-950/60 border border-slate-800 p-4 rounded-xl">
+                <h3 class="text-lg font-bold text-white">Howard O Young &bull; Founder &amp; Managing Director</h3>
+                <p class="text-xs text-sky-400 font-semibold mb-2">2023 – Present</p>
+                <p class="text-sm text-slate-300">Inventor and technology executive whose career spans Litton Guidance &amp; Control Systems, LSI Logic / QLogic, Troika Networks, and Zadara, where he was Director of Solutions Architecture. Holder of six US patents in storage virtualization and Fibre Channel.</p>
+                <p class="text-sm mt-3"><a href="https://howardyoung.co/" class="text-sky-400 hover:text-sky-300 underline">howardyoung.co</a> &bull; <a href="https://howardyoung.tech/about/howard-young/" class="text-sky-400 hover:text-sky-300 underline">Founder profile</a> &bull; <a href="https://howardyoung.tech/about/howard-young/patents/" class="text-sky-400 hover:text-sky-300 underline">Patents</a></p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-sky-400 mb-4 border-b border-slate-800 pb-3 flex items-center gap-2">
+                <i class="fas fa-envelope text-lg"></i> Contact
+            </h2>
+            <address class="not-italic text-slate-300 leading-relaxed">
+                <strong class="text-white">Howard Young Tech</strong><br>
+                104 Apple Ave. Ste 3 PMB #238<br>
+                Dothan, AL 36303, United States<br>
+                <i class="fas fa-phone text-sky-400 mr-1"></i> <a href="tel:+12567630004" class="text-sky-400 hover:text-sky-300">+1 (256) 763-0004</a><br>
+                <i class="fas fa-at text-sky-400 mr-1"></i> <a href="mailto:support@howardyoung.tech" class="text-sky-400 hover:text-sky-300">support@howardyoung.tech</a><br>
+                <i class="fas fa-globe text-sky-400 mr-1"></i> <a href="https://howardyoung.tech/contact/" class="text-sky-400 hover:text-sky-300">howardyoung.tech/contact</a>
+            </address>
+        </section>
+
+        <!-- Official Profiles -->
+        <section class="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-sky-400 mb-4 border-b border-slate-800 pb-3 flex items-center gap-2">
+                <i class="fas fa-link text-lg"></i> Official Profiles
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="https://howardyoung.tech/" class="flex items-center gap-3 bg-slate-950/60 border border-slate-800 hover:border-sky-500 p-4 rounded-xl transition">
+                    <i class="fas fa-globe text-2xl text-sky-400 w-8 text-center"></i>
+                    <span><strong class="text-white block">Official Website</strong><span class="text-xs text-slate-400">howardyoung.tech</span></span>
+                </a>
+                <a href="https://www.linkedin.com/company/howard-young-tech-llc/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-slate-950/60 border border-slate-800 hover:border-sky-500 p-4 rounded-xl transition">
+                    <i class="fab fa-linkedin text-2xl text-sky-400 w-8 text-center"></i>
+                    <span><strong class="text-white block">LinkedIn</strong><span class="text-xs text-slate-400">howard-young-tech-llc</span></span>
+                </a>
+                <a href="https://www.crunchbase.com/organization/howard-young-tech" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-slate-950/60 border border-slate-800 hover:border-sky-500 p-4 rounded-xl transition">
+                    <i class="fas fa-chart-line text-2xl text-sky-400 w-8 text-center"></i>
+                    <span><strong class="text-white block">Crunchbase</strong><span class="text-xs text-slate-400">organization/howard-young-tech</span></span>
+                </a>
+                <a href="https://github.com/Howard-Young-Tech" class="flex items-center gap-3 bg-slate-950/60 border border-slate-800 hover:border-sky-500 p-4 rounded-xl transition">
+                    <i class="fab fa-github text-2xl text-sky-400 w-8 text-center"></i>
+                    <span><strong class="text-white block">GitHub</strong><span class="text-xs text-slate-400">Howard-Young-Tech</span></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-800 py-6 px-6 text-center text-xs text-slate-500">
+        &copy; 2023 – 2026 Howard Young Tech. Official site: <a href="https://howardyoung.tech/" class="text-sky-400 hover:text-sky-300">howardyoung.tech</a>
+    </footer>
 </body>
 </html>
